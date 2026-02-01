@@ -1,0 +1,5 @@
+{
+  "name": "Industrial Power System CAD Simulator",
+  "description": "An advanced 3D CAD and power-system simulation generator. Visualize and interact with detailed models of power generation, transmission, and distribution components. Simulate various grid scenarios like faults, isolation, and self-healing.",
+  "requestFramePermissions": []
+}
